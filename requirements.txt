@@ -1,0 +1,6 @@
+#bibliotecas
+
+pandas
+numpy
+matplotlib
+scipy
